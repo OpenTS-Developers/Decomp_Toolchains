@@ -17,4 +17,6 @@ then checks every extracted file against the component manifest in `toolkit/tool
 | `vc6-build-tools` | Visual C++ 6.0 linker, librarian, nmake, resource tools |
 | `vc6-sdk` | VC98 runtime, Win32 and DirectX link inputs |
 | `tasm-4.0` | Turbo Assembler 4.0 |
-| `directx5-dxguid` | DirectX 5 `dxguid.lib` |
+| `directx52-sdk` | DirectX 5.2 import libraries, `dxguid.lib` and headers |
+| `directx61-dxguid` | DirectX 6.1 `dxguid.lib` |
+| `diffzilla` | The diffzilla comparison tool |
