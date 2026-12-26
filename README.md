@@ -20,3 +20,5 @@ then checks every extracted file against the component manifest in `toolkit/tool
 | `directx52-sdk` | DirectX 5.2 import libraries, `dxguid.lib` and headers |
 | `directx61-dxguid` | DirectX 6.1 `dxguid.lib` |
 | `diffzilla` | The diffzilla comparison tool |
+| `diffzilla-mcp-venv` | Python 3.13 packages for the diffzilla MCP adapter |
+| `psx-probe` | GCC 2.8.1 for PlayStation, maspsx and GNU as, for the Dune 2000 comparisons (optional) |
