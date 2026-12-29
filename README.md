@@ -16,6 +16,10 @@ then checks every extracted file against the component manifest in `toolkit/tool
 | `vc6-headers` | Visual C++ 6.0 headers |
 | `vc6-build-tools` | Visual C++ 6.0 linker, librarian, nmake, resource tools |
 | `vc6-sdk` | VC98 runtime, Win32 and DirectX link inputs |
+| `vc6-rtm-compiler` | Visual C++ 6.0 compiler and linker, original release without a service pack |
+| `vc6-rtm-headers` | Visual C++ 6.0 headers of the original release |
+| `vc6-rtm-build-tools` | Librarian, nmake and resource tools of the original release, with the VC6 assembler |
+| `vc6-rtm-sdk` | VC98 runtime and import libraries of the original release |
 | `tasm-4.0` | Turbo Assembler 4.0 |
 | `directx52-sdk` | DirectX 5.2 import libraries, `dxguid.lib` and headers |
 | `directx61-dxguid` | DirectX 6.1 `dxguid.lib` |
